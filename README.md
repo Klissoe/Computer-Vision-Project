@@ -1,6 +1,6 @@
 # Automated Handwritten Str8ts Puzzle Recognition
 
-This repository contains the final report for my project **"Automated Handwritten Str8ts Puzzle Recognition"**, carried out from September 2025 to December 2025 during my studies at the Hong Kong University of Science and Technology. The project focused on detecting and classifying handwritten Str8ts puzzles using deep learning.
+This repository contains the final report for my team project **"Automated Handwritten Str8ts Puzzle Recognition"**, carried out from September 2025 to December 2025 during my studies at the Hong Kong University of Science and Technology. The project focused on detecting and classifying handwritten Str8ts puzzles using deep learning.
 
 ## Project description
 
@@ -13,6 +13,4 @@ This repository contains the final report for my project **"Automated Handwritte
 - `Final Report CV Project.pdf` – the full report describing the methodology, implementation details, and results.
 - No code is included in this repository; the report contains the full technical description of the approach.
 
-## How to use this repository
 
-This is a documentation‑only repository. Simply open `Final Report CV Project.pdf` to read the full report.
